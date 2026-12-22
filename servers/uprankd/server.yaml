@@ -1,0 +1,23 @@
+name: uprankd
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: ecommerce
+  tags:
+    - ecommerce
+    - seo
+    - marketing
+    - link-building
+    - remote
+about:
+  title: Uprankd
+  description: Find websites that publish sponsored articles at prices agreed in advance, check whether links you bought are still live, and request placements
+  icon: https://www.google.com/s2/favicons?domain=uprankd.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://connect.uprankd.com/mcp
+oauth:
+  - provider: uprankd
+    secret: uprankd.personal_access_token
+    env: UPRANKD_PERSONAL_ACCESS_TOKEN
